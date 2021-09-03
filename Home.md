@@ -24,6 +24,7 @@ Welcome to the ProjectZero wiki!
 * [StandUp 8-31](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-8-31)
 * [StandUp 9-01](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-1)
 * [StandUp 9-02](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-2)
+* [StandUp 9-03](https://github.com/Herson100/ProjectOne/wiki/StandUp-9-3)
 
 
 # NOTES and REVIEWS
@@ -41,6 +42,10 @@ Welcome to the ProjectZero wiki!
 ### Week 3
 * [Metadata Management](https://github.com/ViNguyen15/ProjectZero/wiki/Week-3-Metadata-Management)
 * [Data Management & Visualization](https://github.com/ViNguyen15/ProjectZero/wiki/Week-3-Data-Management-&-Visualization)
+
+### Week 4
+* []
+* []
 
 
 # SPRINTS
