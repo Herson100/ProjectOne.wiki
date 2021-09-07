@@ -25,6 +25,7 @@ Welcome to the ProjectZero wiki!
 * [StandUp 9-01](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-1)
 * [StandUp 9-02](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-2)
 * [StandUp 9-03](https://github.com/Herson100/ProjectOne/wiki/StandUp-9-3)
+* [StandUp 9-07](https://github.com/Herson100/ProjectOne/wiki/Standup-9-7)
 
 
 # NOTES and REVIEWS
