@@ -2,6 +2,6 @@ ajwensley
 
 > Created 'Locations' custom object
 
-> Added first API as remote site
+> Added Ditancealculator and Geocoder as remote sites
 
-> Created DistanceCalculator Visualforce page and DistanceCalculatorController class
+> Created DistanceCalculator Visualforce page and DistanceCalculatorController, LocationWrapper, and Apihandler classes
