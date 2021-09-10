@@ -1,0 +1,1 @@
+Make sure there is only 1 card per person in the columns between the backlog and completed. We work on 1 card until it's completed in ScrumBan! If you need to break the cards into more to reflect your process, then do so.
