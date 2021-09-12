@@ -8,4 +8,4 @@ ajwensley
 
 > Created DistanceCalculatorController, LocationWrapper, Apihandler, and OrderCompleteController classes
 
-> Created TestDistanceCalculatorController, TestLocationWrapper, and ApiMock test classes
+> Created TestDistanceCalculatorController, TestLocationWrapper, ApiMock, and TestDistanceCalculatorAddressByUser test classes
