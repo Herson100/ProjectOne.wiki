@@ -4,4 +4,8 @@ ajwensley
 
 > Added Ditancealculator and Geocoder as remote sites
 
-> Created DistanceCalculator Visualforce page and DistanceCalculatorController, LocationWrapper, and Apihandler classes
+> Created DistanceCalculator and OrderComplete Visualforce pages 
+
+> Created DistanceCalculatorController, LocationWrapper, Apihandler, and OrderCompleteController classes
+
+> Created TestDistanceCalculatorController, TestLocationWrapper, and ApiMock test classes
