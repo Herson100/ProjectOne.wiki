@@ -2,7 +2,7 @@ ajwensley
 
 > Created 'Locations' custom object
 
-> Added DitanceCalculator and Geocoder as remote sites
+> Added DistanceCalculator and Geocoder as remote sites
 
 > Created DistanceCalculator and OrderComplete Visualforce pages 
 
