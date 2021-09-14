@@ -47,7 +47,8 @@ Future:
 - need to work on time management and be more productive in given time
 
 
-Josh Retrospective:
+Josh Retrospective
+--------------------------------------------------------
 
 As a group, I don't think we did a great job with the design step for our project. Better organization
 for our tasks and how we assign story points to keep track of our velocity is something we need to
@@ -85,7 +86,8 @@ step of the SDLC.
 3.) Don't feel like everything in a project you work on has to be perfect. 
 
 
-Andrew's retrospective:
+Andrew's retrospective
+--------------------------------------------------------
 
 Should have been more organized from the start deciding how everyone's pages were going to intersect and what had to been coordinated to support that
 
