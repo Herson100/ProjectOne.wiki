@@ -33,6 +33,7 @@ Welcome to the ProjectZero wiki!
 * [Standup 9-10](https://github.com/Herson100/ProjectOne/wiki/Standup-9-10)
 * [StandUp 9-13](https://github.com/Herson100/ProjectOne/wiki/Standup-9-13)
 * [StandUp 9-15](https://github.com/Herson100/ProjectOne/wiki/Standup-9-15)
+* [StandUp 9-16](https://github.com/Herson100/ProjectOne/wiki/Standup-9-16)
 
 
 # NOTES and REVIEWS
